@@ -1,0 +1,27 @@
+{
+  "name": "Alan Pérez",
+  "headline": "Software engineer · AI & Python",
+  "post_language": "en",
+  "transcript_language": "es",
+  "llm_model": "claude-sonnet-5-5",
+  "whisper_model": "small",
+  "tone": "honest, specific, no buzzwords, no hashtag spam, first person, a bit of humor",
+  "tone_examples": [],
+  "projects": {
+    "streamcut": {
+      "description": "Open-source engine that turns long OBS stream recordings into vertical clips, supercut summaries and Final Cut Pro projects.",
+      "confidential": false,
+      "private_terms": []
+    },
+    "habilog": {
+      "description": "Personal reporter: video logs -> work journal -> LinkedIn drafts.",
+      "confidential": false,
+      "private_terms": []
+    },
+    "proyecto-larvas": {
+      "description": "YOLO larvae detection and measurement (research software, owned by the university).",
+      "confidential": true,
+      "private_terms": []
+    }
+  }
+}
